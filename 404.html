@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Signal Lost | Shiv Sonu Studio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <style>
+        .error-container {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            background: radial-gradient(circle, rgba(15, 23, 42, 0.02) 0%, rgba(255, 255, 255, 1) 70%);
+        }
+
+        .error-code {
+            font-size: clamp(8rem, 20vw, 12rem);
+            font-weight: 900;
+            line-height: 1;
+            color: var(--primary);
+            position: relative;
+            margin-bottom: 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .error-code span {
+            color: var(--accent);
+        }
+
+        /* Static/Glitch Effect for the 404 */
+        .error-code::before {
+            content: "404";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            color: var(--danger);
+            opacity: 0.3;
+            z-index: -1;
+            animation: glitch 2s infinite;
+        }
+
+        @keyframes glitch {
+            0% {
+                transform: translate(0);
+            }
+
+            20% {
+                transform: translate(-3px, 3px);
+            }
+
+            40% {
+                transform: translate(-3px, -3px);
+            }
+
+            60% {
+                transform: translate(3px, 3px);
+            }
+
+            80% {
+                transform: translate(3px, -3px);
+            }
+
+            100% {
+                transform: translate(0);
+            }
+        }
+
+        .error-message h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .error-message p {
+            color: var(--text-muted);
+            max-width: 500px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+
+        .broken-tape-icon {
+            font-size: 4rem;
+            color: var(--border);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body class="loading">
+
+    <!-- LOADER (Same as your other pages) -->
+    <div id="loader">
+        <div class="loader-icons">
+            <i class="fas fa-tape"></i>
+            <i class="fas fa-compact-disc"></i>
+            <i class="fas fa-video"></i>
+        </div>
+        <div class="loader-text">Shiv Sonu Studio<br>Searching for Signal...</div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo-box">
+            <div class="logo-icon"><i class="fas fa-play"></i> SHIV</div>
+            <div class="logo-text">SONU STUDIO</div>
+        </a>
+        <a href="index.html" class="btn-primary shine-effect">BACK TO HOME</a>
+    </header>
+
+    <!-- 404 CONTENT -->
+    <section class="error-container">
+        <div class="broken-tape-icon" data-aos="fade-down">
+            <i class="fas fa-tv"></i>
+        </div>
+        <div class="error-code" data-aos="zoom-in">
+            4<span>0</span>4
+        </div>
+        <div class="error-message" data-aos="fade-up">
+            <h2>Signal Lost / Page Not Found</h2>
+            <p>Much like an old VHS tape, this page seems to have degraded or moved. Don't let your memories do the
+                same!</p>
+
+            <div class="hero-actions" style="justify-content: center;">
+                <a href="index.html" class="btn-primary shine-effect">Return to Home</a>
+                <a href="https://wa.me/919999339371" class="btn-outline">
+                    <i class="fab fa-whatsapp"></i> Contact Support
+                </a>
+            </div>
+        </div>
+    </section>
+<!-- INTERNAL LINKS (SEO BOOST) -->
+    <div class="internal-seo-navigation" data-aos="fade-up">
+        <h3 class="seo-nav-title">Explore Other Restoration Services</h3>
+        <div class="seo-nav-links">
+            <a href="vhs.html"><i class="fas fa-tape"></i> VHS to Digital</a>
+            <a href="minidv.html"><i class="fas fa-video"></i> MiniDV Transfer</a>
+            <a href="cd.html"><i class="fas fa-compact-disc"></i> CD/DVD Recovery</a>
+        </div>
+    </div>
+    <!-- FOOTER (Simplified) -->
+    <footer>
+        <div class="logo-box" style="justify-content:center; margin-bottom:15px;">
+            <div class="logo-icon"><i class="fas fa-play"></i> SHIV</div>
+            <div class="logo-text" style="color: white;">SONU STUDIO</div>
+        </div>
+        <p>India's Premium Media Archiving & Tape Restoration Service.</p>
+        <p style="margin-top: 10px; font-size: 14px; color: #94a3b8;">&copy; 2024 Shiv Sonu Studio. All rights reserved.
+            <br>Location: Dadri, Delhi NCR | Servicing Pan India.
+        </p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
